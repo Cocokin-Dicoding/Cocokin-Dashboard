@@ -1,4 +1,5 @@
-# Beijing Air Quality Dashboard
+# Cocokin-Dashboard
+Dashboard streamlit Cocokin
 
 ## Setup Environment - Shell/Terminal
 ```
