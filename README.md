@@ -6,10 +6,10 @@ Dashboard streamlit Cocokin
 mkdir dashboard & cd dashboard
 python -m venv venv
 
-**macOS/Linux:** source venv/bin/activate
+macOS/Linux: source venv/bin/activate
 
 ### Aktivasi Virtual Environment
-**Windows:** .\venv\Scripts\activate
+Windows: .\venv\Scripts\activate
 
 ### Instalasi Library
 pip install -r requirements.txt
